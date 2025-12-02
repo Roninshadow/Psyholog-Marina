@@ -1,0 +1,46 @@
+@use 'variables' as *;
+
+  .faq {
+    padding: 70px 0;
+
+    .container {
+      .faq__title {
+        margin-bottom: 50px;
+      }
+      .faq__list {
+        display: flex;
+        gap: 5px;
+        flex-direction: column;
+        .faq__item {
+          .faq__item-question {
+            padding: 20px;
+            background-color: $white;
+            @include border-radius-10;
+            position: relative;
+            &::before {
+              content: url("data:image/svg+xml,%3Csvg%20width%3D%2210%22%20height%3D%228%22%20viewBox%3D%220%200%2010%208%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M4.824%207.5215L0.824%200.817499L2.024%200.817499L5.144%205.9375L8.28%200.8175L9.448%200.8175L5.416%207.5215L4.824%207.5215Z%22%20fill%3D%22%239B7DE5%22/%3E%3C/svg%3E");
+              position: absolute;
+              top: 20px;
+              right: 20px;
+              @include p-16-reg;
+              color: $main;
+            }
+          }
+          .faq__item-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: .2s;
+            color: $gray;
+          }
+        }
+        .active {
+          .faq__item-answer {
+            max-height: 500px;
+            padding: 20px;
+            background-color: $white;
+            @include border-radius-10;
+          }
+        }
+      }
+    }
+  }

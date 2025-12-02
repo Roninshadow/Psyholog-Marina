@@ -1,0 +1,71 @@
+@use 'variables' as *;
+.hero {
+	background-color: $white;
+	padding: 70px 20px;
+	.container {
+		.hero__flex {
+			display: flex;
+			align-items: center;
+			gap: 20px;
+			.hero__content {
+				display: flex;
+				flex-direction: column;
+				gap: 30px;
+				.hero__title {
+					font-size: 26px;
+					letter-spacing: 0.7px;
+				}
+				.hero__subtitle {
+          @include p-22-regular;
+				}
+				.hero__content-bottom {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+					.hero__buttons {
+            display: flex;
+            gap: 10px;
+						@media (max-width: 1024px) {
+							flex-direction: column;
+							gap: 10px;
+						}
+						.hero__button-consult {
+              @include main-btn;
+              transition: .3s;
+							&:hover {
+                @include white-btn;
+							}
+						}
+						.hero__button-services {
+              @include white-btn;
+              transition: .3s;
+              padding: 15px 20px;
+							&:hover {
+              @include main-btn;
+              padding: 15px 20px;
+							}
+						}
+					}
+					.hero__text {
+            @include p-16-reg;
+            color: $gray;
+					}
+				}
+			}
+			.hero__image {
+        @include border-radius-10;
+        margin-right: -12px;
+				@media (max-width: 1024px) {
+					display: none;
+				}
+			}
+		}
+	}
+}
+.hero__image-mobile {
+	@include border-radius-10;
+	display: none;
+	@media (max-width: 1024px) {
+		display: block;
+	}
+}

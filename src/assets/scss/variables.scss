@@ -1,0 +1,51 @@
+$bg: #f3f0f9;
+$white: #ffffff;
+$black: #2d2d2d;
+$main: #9b7de5;
+$gray: #939393;
+
+@mixin p-22-regular {
+	font-weight: 400;
+	font-size: 22px;
+	line-height: 140%;
+}
+@mixin p-16-med {
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 140%;
+}
+@mixin p-16-reg {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 140%;
+}
+@mixin p-14-reg {
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 140%;
+}
+
+@mixin border-radius-10 {
+	border-radius: 10px;
+}
+@mixin underline {
+	border-bottom: dashed 1px $gray;
+}
+
+@mixin main-btn {
+	padding: 15px 30px;
+	border-radius: 999px;
+	background-color: $main;
+	color: $white;
+}
+@mixin white-btn {
+	border-radius: 999px;
+	border: 1px solid $main;
+	background-color: $white;
+	color: $main;
+}
+@mixin number {
+	padding: 0.5px 9.5px;
+	background-color: rgba($main, 0.2);
+	color: $main;
+}

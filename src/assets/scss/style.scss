@@ -1,0 +1,76 @@
+@use 'variables' as *;
+@use 'sass:meta';
+@use 'reset';
+body {
+	font-family: 'Manrope', sans-serif;
+	line-height: 140%;
+	background-color: $bg;
+}
+.container {
+	max-width: 1250px;
+	margin: 0 auto;
+	@media (max-width: 1024px) {
+		max-width: 984px;
+		margin: 0 auto;
+	}
+	@media (max-width: 768px) {
+		max-width: 728px;
+		margin: 0 auto;
+	}
+	@media (max-width: 600px) {
+		max-width: 560px;
+		margin: 0 auto;
+	}
+	@media (max-width: 480px) {
+		max-width: 450px;
+		margin: 0 auto;
+	}
+	@media (max-width: 415px) {
+		max-width: 395px;
+		margin: 0 auto;
+	}
+	@media (max-width: 400px) {
+		max-width: 360px;
+		margin: 0 auto;
+	}
+	@media (max-width: 380px) {
+		max-width: 320px;
+		margin: 0 auto;
+	}
+	@media (max-width: 320px) {
+		max-width: 310px;
+		margin: 0 auto;
+	}
+}
+h1 {
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 140%;
+	letter-spacing: 0.5px;
+}
+h2 {
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 140%;
+	letter-spacing: 0.5px;
+
+}
+h3 {
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 140%;
+	letter-spacing: 0.5px;
+
+}
+.scroll-block {
+	overflow: hidden;
+}
+@include meta.load-css('about');
+@include meta.load-css('faq');
+@include meta.load-css('footer');
+@include meta.load-css('header');
+@include meta.load-css('hero');
+@include meta.load-css('recomended');
+@include meta.load-css('record');
+@include meta.load-css('result');
+@include meta.load-css('services');

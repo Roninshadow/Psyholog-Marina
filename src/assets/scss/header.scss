@@ -1,0 +1,102 @@
+@use 'variables' as *;
+
+.header {
+	background-color: $white;
+	padding: 16px 0;
+	@media (max-width: 1024px) {
+		border-bottom: 1px solid $gray;
+	}
+	.container {
+		.header__flex {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			.header__logo {
+				color: $main;
+				font-weight: 800;
+				letter-spacing: 0.5px;
+			}
+			.header__navList {
+				display: flex;
+				gap: 20px;
+				@media (max-width: 1024px) {
+					display: none;
+				}
+			}
+			.header__button {
+				@include main-btn;
+				transition: 0.3s;
+				@include p-16-med;
+				&:hover {
+					@include white-btn;
+				}
+				@media (max-width: 1024px) {
+					display: none;
+				}
+			}
+			.header__nav-item {
+				color: $gray;
+				@include p-16-reg;
+				letter-spacing: 0px;
+			}
+		}
+	}
+}
+.header__burger {
+	position: fixed;
+	left: 0;
+	right: 0;
+	top: 62px;
+	border: none;
+	padding: 70px 20px;
+	background-color: $bg;
+  overflow: visible;
+	max-width: none;
+	width: 100%;
+	.headerBurger__navList {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+		.headerBurger__nav-item {
+			color: $black;
+			@include p-16-reg;
+		}
+	}
+	.headerBurger__button {
+		@include main-btn;
+		transition: 0.3s;
+		margin-top: 50px;
+		@include p-16-med;
+		&:hover {
+			@include white-btn;
+		}
+	}
+  .header__burger-close {
+    position: absolute;
+    right: 13px;
+    top: -45px;
+		@media (max-width: 768px) {
+			right: 10px;
+		}
+		@media (max-width: 480px) {
+			right: 16px;
+		}
+		@media (max-width: 415px) {
+			right: 8px;
+		}
+		@media (max-width: 415px) {
+			right: 5px;
+		}
+  }
+}
+.header__burger-open {
+	display: none;
+	@media (max-width: 1024px) {
+		display: block;
+	}
+}
+.header__burger-cross {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+}

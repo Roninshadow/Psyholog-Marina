@@ -1,0 +1,79 @@
+@use 'variables' as *;
+
+.footer {
+  background-color: $main;
+  padding: 16px 0;
+  .container {
+    .footer__flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      @media (max-width: 1024px) {
+        flex-direction: column;
+        align-items: center; 
+        gap: 50px;
+      }
+      @media (max-width: 415px) {
+        flex-direction: column;
+        align-items: start;
+      }
+      .footer__logo {
+        font-weight: 800;
+        color: $white;
+      }
+
+      .footer__navList {
+        display: flex;
+        gap: 20px;
+        @media (max-width: 1024px) {
+          flex-direction: column;
+          align-items: center;
+          @media (max-width: 415px) {
+            flex-direction: column;
+            align-items: start;
+          }
+        }
+        .footer__nav-item {
+          color: $white;
+          .footer__nav-link {
+          }
+        }
+      }
+
+      .footer__button {
+        @include white-btn;
+        padding: 15px 30px;
+        transition: .3s;
+        &:hover {
+          @include main-btn;
+        }
+      }
+    }
+
+    .footer__bottom {
+      display: flex;
+      color: $white;
+      align-items: center;
+      gap: 14px;
+      margin-top: 50px;
+      @media (max-width: 480px) {
+        flex-direction: column;
+        align-items: start;
+      }
+      .footer__site {
+        padding: 5px 10px;
+        background-color: #046D53;
+        font-family: "Raleway", sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+
+      }
+
+      .footer__rights {
+      }
+
+      .footer__politics {
+      }
+    }
+  }
+}

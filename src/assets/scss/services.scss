@@ -1,0 +1,189 @@
+@use 'variables' as *;
+.services {
+	padding: 70px 328px;
+	background-color: $white;
+	padding-right: 200px;
+	@media (max-width: 1440px) {
+		padding-left: 100px;
+	}
+	@media (max-width: 1280px) {
+		padding-left: 60px;
+	}
+	@media (max-width: 1024px) {
+		padding-right: 20px;
+		padding-left: 20px;
+	}
+	.services__tabs {
+		display: flex;
+		align-items: center;
+		gap: 5px;
+		margin-top: 52px;
+		overflow-x: auto;
+		.services__tab {
+			@include white-btn;
+			padding: 15px 20px;
+			flex-shrink: 0;
+		}
+		.active-tab {
+			@include main-btn;
+			padding: 15px 20px;
+		}
+	}
+	.services__Iam {
+		margin-top: 50px;
+		.services__blocks {
+			.services__Iam-block {
+				display: none;
+				.services__flex {
+					display: flex;
+					gap: 20px;
+					@media (max-width: 1024px) {
+						flex-direction: column;
+					}
+					.services__Iam-left {
+						max-width: calc((100% - 20px) / 2);
+						@media (max-width: 1024px) {
+							max-width: 100%;
+							margin: 0 auto;
+							order: 2;
+						}
+						.services__Iam-image {
+							@include border-radius-10;
+							object-fit: cover;
+							object-position: top;
+							@media (max-width: 480px) {
+								width: 100%;
+								height: 230px;
+							}
+						}
+						
+						.services__Iam-quote {
+							margin-top: 7px;
+							padding: 20px 15px;
+							.services__Iam-quote-title {
+								@include p-14-reg;
+								margin-bottom: 10px;
+							}
+							.services__Iam-quote-author {
+								@include p-14-reg;
+							}
+						}
+					}
+					.services__Iam-right {
+						max-width: calc((100% - 15px) / 2);
+						@media (max-width: 1024px) {
+							max-width: 100%;
+							padding: 0 240px;
+						}
+						@media (max-width: 768px) {
+							max-width: 100%;
+							padding: 0 60px;
+						}
+						@media (max-width: 480px) {
+							max-width: 100%;
+							padding: 0 10px;
+						}
+						.services__Iam-icon {
+							padding: 5px 26px;
+							@include border-radius-10;
+							border: 1px solid $bg;
+							margin-top: 20px;
+						}
+						.services__Iam-images {
+							display: flex;
+							gap: 10px;
+							.services__Iam-icon {
+							}
+						}
+						.services__Iam-characteristic {
+							margin-top: 13px;
+							display: flex;
+							flex-direction: column;
+							gap: 9px;
+							.services__Iam-characteristic-item {
+								display: flex;
+								gap: 10px;
+								@include underline;
+								width: fit-content;
+								padding-bottom: 5px;
+								.services__Iam-characteristic-item-title {
+									white-space: nowrap;
+									@include p-14-reg;
+								}
+								.services__Iam-characteristic-item-text {
+									white-space: nowrap;
+									@include p-14-reg;
+								}
+							}
+						}
+
+						.services__Iam-content-title {
+							margin-top: 20px;
+						}
+
+						.services__Iam-content-list {
+							display: flex;
+							margin-top: 20px;
+							flex-wrap: wrap;
+							gap: 10px;
+							.services__Iam-content-item {
+								@include p-14-reg;
+								white-space: nowrap;
+								@include underline;
+								width: fit-content;
+								padding-bottom: 5px;
+								@media (max-width: 415px) {
+									white-space: wrap;
+								}
+							}
+						}
+
+						.services__Iam-buy {
+							margin-top: 20px;
+							.services__Iam-buy-btn {
+								@include main-btn;
+								transition: 0.3s;
+								&:hover {
+									@include white-btn;
+								}
+							}
+
+							.services__Iam-price {
+								display: flex;
+								gap: 10px;
+								@include underline;
+								width: fit-content;
+								margin-top: 10px;
+								.services__Iam-buy-text {
+									@include p-16-med;
+								}
+
+								.services__Iam-buy-price {
+									@include p-14-reg;
+								}
+							}
+						}
+					}
+				}
+			}
+			.active-block {
+				display: block;
+			}
+		}
+	}
+}
+.position-correct {
+	margin-top: -15px;
+}
+.wrap {
+	white-space: wrap !important;
+	flex-wrap: wrap;
+}
+.width {
+	@media (max-width: 480px) {
+		width: 100% !important;
+	}
+}
+.services__title {
+	letter-spacing: 0.5px;
+}
